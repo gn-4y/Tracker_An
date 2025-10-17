@@ -1,0 +1,62 @@
+body{
+    background-image: url('https://wallpapercave.com/wp/wp8546937.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Snell Roundhand, cursive;
+}
+.container {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+}
+.form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+
+input[type="text"],
+input[type="number"] {
+    flex: 1;
+    padding: 8px;
+}
+button {
+    padding: 8px 16px;
+    background: #744774;
+    color: white;
+    border: #a29e96;
+    cursor: pointer;
+}
+button :hover{
+    background: #59554d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #a29e96;
+    color: white;
+}
+td, th {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.actions button.edit {
+    background: #59554d;
+}
+h1 {
+    color: #fdedcd;
+}

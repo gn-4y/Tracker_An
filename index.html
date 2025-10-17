@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Tracker</h1>
+    
+    <div class="form">
+      <input type="text" id="titre" placeholder="Name">
+      <input type="number" id="chapitre" placeholder="Last episode read">
+      <label><input type="checkbox" id="termine"> Finished</label>
+      <button onclick="ajouterManga()">Add</button>
+    </div>
+
+    <table id="tableau">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Chapter</th>
+          <th>Finished</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="liste-mangas"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
